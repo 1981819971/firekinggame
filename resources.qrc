@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Anqila/angela.png</file>
+        <file>Anqila/fireball.png</file>
+        <file>Anqila/laser.png</file>
+        <file>audio/amatearasu.wav.wav</file>
+        <file>audio/huoshaopp.wav.wav</file>
+        <file>Anqila/amatearasu.png</file>
+        <file>Anqila/itachi.png</file>
+        <file>Anqila/crow.png</file>
+        <file>Anqila/healthbar.png</file>
+        <file>map.jpg</file>
+    </qresource>
+</RCC>
